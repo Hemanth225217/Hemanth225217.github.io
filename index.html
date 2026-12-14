@@ -239,21 +239,24 @@
         </article>
 
         <!-- Multimodal Emotion Recognition -->
-        <article class="project-card reveal" data-category="ai">
+        <article class="project-card project-card--hero reveal" data-category="ai">
           <div class="project-card__head">
-            <span class="project-card__category">Artificial Intelligence</span>
+            <span class="project-card__category">Deep Learning &middot; Final-Year Project</span>
           </div>
           <h3 class="project-card__title">Multimodal Emotion Recognition</h3>
           <p class="project-card__desc">
-            Recognizes 7 emotions in TV-show dialogue (MELD dataset) by combining text, audio and video.
-            The model learns how much to trust each one for every line, using cross-attention and the
-            surrounding conversation. Best ensemble: 67.89% accuracy, comparable to published research.
+            Recognizes 7 emotions in TV-show dialogue (MELD dataset) by fusing text, audio and video, with a
+            network that learns how much to trust each for every line. The final model, a stacked ensemble of
+            17 model families, reaches 68.35% accuracy and 66.84% weighted F1, comparable to the published
+            AMB-DSGDN model. Added face-expression video features (MTCNN + ViT) that made the video channel
+            useful, tested the approach on a second dataset (MC-EIU), and measured how much the model relies
+            on the surrounding conversation. Includes a web demo with a live context heat map.
           </p>
           <ul class="project-card__stack" role="list">
-            <li>Python</li><li>PyTorch</li><li>Deep Learning</li><li>Transformers</li><li>RoBERTa / DeBERTa</li><li>Multimodal Fusion</li>
+            <li>Python</li><li>PyTorch</li><li>Transformers</li><li>RoBERTa / DeBERTa</li><li>Computer Vision</li><li>Multimodal Fusion</li><li>Ensemble Learning</li>
           </ul>
           <div class="project-card__actions">
-            <a href="https://github.com/Hemanth225217/Multimodal-Emotion-Recognition" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub &rarr;</a>
+            <a href="https://github.com/Hemanth225217/Multimodal-Emotion-Recognition/tree/final-review" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub &rarr;</a>
           </div>
         </article>
 
